@@ -1,0 +1,1625 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Style Guide - Component Library</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="bootstrap-5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar-styleguide" data-bs-offset="80">
+
+    <!-- Navigation -->
+    <nav id="navbar-styleguide" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="bi bi-palette-fill me-2"></i>Style Guide
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#typography">Tipografía</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#headers">Headers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#heroes">Heroes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#ctas">CTAs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#forms">Formularios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#footers">Footers</a>
+                    </li>
+                    <li class="nav-item ms-3">
+                        <button id="darkModeToggle" class="btn btn-outline-light btn-sm">
+                            <i class="bi bi-moon-fill"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-main bg-gradient text-white py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-3 fw-bold mb-4 animate-fadeInUp">
+                        Landing Page Component Library
+                    </h1>
+                    <p class="lead mb-4 animate-fadeInUp animation-delay-1">
+                        Una colección completa de componentes modernos para crear landing pages impactantes.
+                        Basado en Bootstrap 5.3.8 con estilos personalizados, animaciones y dark mode.
+                    </p>
+                    <div class="d-flex gap-3 justify-content-center animate-fadeInUp animation-delay-2">
+                        <a href="#typography" class="btn btn-light btn-lg">
+                            Explorar Componentes
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-lg">
+                            Ver Documentación
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Typography Section -->
+    <section id="typography" class="py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="badge bg-primary mb-2">Tipografía</span>
+                <h2 class="display-5 fw-bold mb-3">Sistema Tipográfico</h2>
+                <p class="lead text-muted">Jerarquía de textos, estilos y variantes para comunicar efectivamente</p>
+            </div>
+
+            <!-- Headings -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Headings - Títulos</h3>
+                <div class="bg-light p-4 rounded-3">
+                    <h1 class="mb-3">H1 - Heading Principal <span class="text-muted fs-6">(Display Heading)</span></h1>
+                    <h2 class="mb-3">H2 - Heading Secundario <span class="text-muted fs-6">(Section Title)</span></h2>
+                    <h3 class="mb-3">H3 - Heading Terciario <span class="text-muted fs-6">(Subsection)</span></h3>
+                    <h4 class="mb-3">H4 - Heading Cuarto Nivel</h4>
+                    <h5 class="mb-3">H5 - Heading Quinto Nivel</h5>
+                    <h6 class="mb-3">H6 - Heading Sexto Nivel</h6>
+                </div>
+            </div>
+
+            <!-- Display Headings -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Display Headings - Títulos Hero</h3>
+                <div class="bg-light p-4 rounded-3">
+                    <h1 class="display-1 mb-3">Display 1</h1>
+                    <h1 class="display-2 mb-3">Display 2</h1>
+                    <h1 class="display-3 mb-3">Display 3</h1>
+                    <h1 class="display-4 mb-3">Display 4</h1>
+                    <h1 class="display-5 mb-3">Display 5</h1>
+                    <h1 class="display-6">Display 6</h1>
+                </div>
+            </div>
+
+            <!-- Body Text -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Body Text - Texto de Párrafo</h3>
+                <div class="bg-light p-4 rounded-3">
+                    <p class="lead mb-3">
+                        <strong>Lead paragraph:</strong> Este es un párrafo destacado que se usa para introducir secciones importantes.
+                        Es más grande y tiene más peso visual que el texto regular.
+                    </p>
+                    <p class="mb-3">
+                        Párrafo regular con texto normal. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                    <p class="small mb-3">
+                        Texto pequeño para notas al pie o información secundaria.
+                        Ut enim ad minim veniam, quis nostrud exercitation.
+                    </p>
+                    <p class="text-muted">
+                        Texto muted para contenido de menor importancia o estados deshabilitados.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Text Colors -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Colores de Texto</h3>
+                <div class="bg-light p-4 rounded-3">
+                    <p class="text-primary mb-2">.text-primary - Texto primario</p>
+                    <p class="text-secondary mb-2">.text-secondary - Texto secundario</p>
+                    <p class="text-success mb-2">.text-success - Texto de éxito</p>
+                    <p class="text-danger mb-2">.text-danger - Texto de peligro</p>
+                    <p class="text-warning mb-2">.text-warning - Texto de advertencia</p>
+                    <p class="text-info mb-2">.text-info - Texto informativo</p>
+                    <p class="text-dark mb-2">.text-dark - Texto oscuro</p>
+                    <p class="text-muted mb-2">.text-muted - Texto muted</p>
+                </div>
+            </div>
+
+            <!-- Text Utilities -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Utilidades de Texto</h3>
+                <div class="bg-light p-4 rounded-3">
+                    <p class="fw-bold mb-2">Texto en negrita (bold)</p>
+                    <p class="fw-normal mb-2">Texto con peso normal</p>
+                    <p class="fw-light mb-2">Texto ligero (light)</p>
+                    <p class="fst-italic mb-2">Texto en cursiva (italic)</p>
+                    <p class="text-decoration-underline mb-2">Texto subrayado</p>
+                    <p class="text-decoration-line-through mb-2">Texto tachado</p>
+                    <p class="text-uppercase mb-2">Texto en mayúsculas</p>
+                    <p class="text-lowercase mb-2">TEXTO EN MINÚSCULAS</p>
+                    <p class="text-capitalize mb-2">texto capitalizado</p>
+                </div>
+            </div>
+
+            <!-- Lists -->
+            <div class="component-showcase">
+                <h3 class="h4 mb-4">Listas</h3>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="bg-light p-4 rounded-3 h-100">
+                            <h5 class="mb-3">Lista Sin Estilo</h5>
+                            <ul class="list-unstyled">
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Primer elemento</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Segundo elemento</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Tercer elemento</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="bg-light p-4 rounded-3 h-100">
+                            <h5 class="mb-3">Lista Ordenada</h5>
+                            <ol>
+                                <li>Primer paso</li>
+                                <li>Segundo paso</li>
+                                <li>Tercer paso</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="bg-light p-4 rounded-3 h-100">
+                            <h5 class="mb-3">Lista Inline</h5>
+                            <ul class="list-inline">
+                                <li class="list-inline-item">Item 1</li>
+                                <li class="list-inline-item">•</li>
+                                <li class="list-inline-item">Item 2</li>
+                                <li class="list-inline-item">•</li>
+                                <li class="list-inline-item">Item 3</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Headers Section -->
+    <section id="headers" class="py-5 bg-light">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="badge bg-primary mb-2">Navegación</span>
+                <h2 class="display-5 fw-bold mb-3">Headers & Navbars</h2>
+                <p class="lead text-muted">Diferentes variantes de navegación para tu landing page</p>
+            </div>
+
+            <!-- Header Variant 1: Light Navbar -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Navbar Light - Navegación Clara</h3>
+                <div class="border rounded-3 overflow-hidden">
+                    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+                        <div class="container">
+                            <a class="navbar-brand fw-bold" href="#">
+                                <i class="bi bi-lightning-fill text-primary me-2"></i>BrandName
+                            </a>
+                            <button class="navbar-toggler" type="button">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="navbar-collapse">
+                                <ul class="navbar-nav mx-auto">
+                                    <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="#">Características</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="#">Precios</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+                                </ul>
+                                <div class="d-flex gap-2">
+                                    <button class="btn btn-outline-primary">Iniciar Sesión</button>
+                                    <button class="btn btn-primary">Registrarse</button>
+                                </div>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+
+            <!-- Header Variant 2: Dark Navbar with Search -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Navbar Dark con Búsqueda</h3>
+                <div class="border rounded-3 overflow-hidden">
+                    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                        <div class="container">
+                            <a class="navbar-brand fw-bold" href="#">
+                                <i class="bi bi-gem text-info me-2"></i>Premium
+                            </a>
+                            <button class="navbar-toggler" type="button">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="navbar-collapse">
+                                <ul class="navbar-nav me-auto">
+                                    <li class="nav-item"><a class="nav-link" href="#">Productos</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="#">Soluciones</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="#">Recursos</a></li>
+                                </ul>
+                                <form class="d-flex me-3">
+                                    <div class="input-group">
+                                        <input type="search" class="form-control form-control-sm" placeholder="Buscar...">
+                                        <button class="btn btn-outline-light btn-sm" type="submit">
+                                            <i class="bi bi-search"></i>
+                                        </button>
+                                    </div>
+                                </form>
+                                <button class="btn btn-info btn-sm">Comenzar</button>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+
+            <!-- Header Variant 3: Transparent Navbar -->
+            <div class="component-showcase">
+                <h3 class="h4 mb-4">Navbar Transparente (para Hero con imagen)</h3>
+                <div class="position-relative rounded-3 overflow-hidden" style="height: 400px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <nav class="navbar navbar-expand-lg navbar-dark position-absolute w-100" style="z-index: 10;">
+                        <div class="container">
+                            <a class="navbar-brand fw-bold text-white" href="#">
+                                <i class="bi bi-star-fill me-2"></i>StartupName
+                            </a>
+                            <button class="navbar-toggler" type="button">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="navbar-collapse">
+                                <ul class="navbar-nav ms-auto">
+                                    <li class="nav-item"><a class="nav-link text-white" href="#">Features</a></li>
+                                    <li class="nav-item"><a class="nav-link text-white" href="#">About</a></li>
+                                    <li class="nav-item"><a class="nav-link text-white" href="#">Team</a></li>
+                                    <li class="nav-item ms-2">
+                                        <a class="btn btn-light btn-sm" href="#">Get Started</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </nav>
+                    <div class="d-flex align-items-center justify-content-center h-100 text-white">
+                        <div class="text-center">
+                            <h2 class="display-4 fw-bold">Hero Section</h2>
+                            <p class="lead">Con navbar transparente</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heroes Section -->
+    <section id="heroes" class="py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="badge bg-primary mb-2">Hero Sections</span>
+                <h2 class="display-5 fw-bold mb-3">Secciones Hero</h2>
+                <p class="lead text-muted">Primeras impresiones impactantes para captar la atención</p>
+            </div>
+
+            <!-- Hero Variant 1: Centered with Image -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Hero Centrado con Imagen</h3>
+                <div class="hero-centered bg-gradient-primary text-white rounded-3 p-5">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6 text-center text-lg-start mb-4 mb-lg-0">
+                            <h1 class="display-4 fw-bold mb-4">Construye algo increíble</h1>
+                            <p class="lead mb-4">
+                                Potencia tu negocio con nuestra plataforma todo-en-uno.
+                                Fácil de usar, poderosa y escalable.
+                            </p>
+                            <div class="d-flex gap-3 justify-content-center justify-content-lg-start">
+                                <button class="btn btn-light btn-lg">Comenzar Gratis</button>
+                                <button class="btn btn-outline-light btn-lg">
+                                    <i class="bi bi-play-circle me-2"></i>Ver Demo
+                                </button>
+                            </div>
+                            <div class="mt-4">
+                                <small class="text-white-50">
+                                    <i class="bi bi-check-circle me-1"></i>Sin tarjeta de crédito
+                                    <span class="mx-2">•</span>
+                                    <i class="bi bi-check-circle me-1"></i>Cancelación gratuita
+                                </small>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="hero-image-placeholder bg-white bg-opacity-10 rounded-3 p-5 text-center">
+                                <i class="bi bi-image" style="font-size: 4rem;"></i>
+                                <p class="mt-3 mb-0">Placeholder para imagen/ilustración</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Variant 2: Split Screen -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Hero Split Screen</h3>
+                <div class="row g-0 rounded-3 overflow-hidden shadow-lg" style="min-height: 500px;">
+                    <div class="col-lg-6 bg-dark text-white p-5 d-flex align-items-center">
+                        <div>
+                            <span class="badge bg-info mb-3">Nuevo</span>
+                            <h2 class="display-5 fw-bold mb-4">La revolución digital empieza aquí</h2>
+                            <p class="lead mb-4">
+                                Transforma tu manera de trabajar con herramientas que se adaptan a ti.
+                            </p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                    Automatización inteligente
+                                </li>
+                                <li class="mb-2">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                    Análisis en tiempo real
+                                </li>
+                                <li class="mb-2">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                    Integración perfecta
+                                </li>
+                            </ul>
+                            <button class="btn btn-primary btn-lg">Explorar Ahora</button>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 bg-gradient-secondary d-flex align-items-center justify-content-center p-5">
+                        <div class="text-center text-white">
+                            <i class="bi bi-laptop" style="font-size: 6rem; opacity: 0.3;"></i>
+                            <p class="mt-3">Imagen o video de fondo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Variant 3: With Form -->
+            <div class="component-showcase">
+                <h3 class="h4 mb-4">Hero con Formulario</h3>
+                <div class="bg-gradient text-white rounded-3 p-5">
+                    <div class="row align-items-center">
+                        <div class="col-lg-7 mb-4 mb-lg-0">
+                            <h2 class="display-5 fw-bold mb-3">Comienza tu prueba gratuita</h2>
+                            <p class="lead mb-4">
+                                Únete a más de 10,000 empresas que ya están transformando su negocio.
+                            </p>
+                            <div class="d-flex align-items-center gap-4 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-star-fill text-warning me-2"></i>
+                                    <span>4.9/5 valoración</span>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-people-fill me-2"></i>
+                                    <span>10,000+ usuarios</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="card shadow-lg border-0">
+                                <div class="card-body p-4">
+                                    <h5 class="card-title text-dark mb-4">Regístrate gratis</h5>
+                                    <form>
+                                        <div class="mb-3">
+                                            <input type="text" class="form-control" placeholder="Nombre completo">
+                                        </div>
+                                        <div class="mb-3">
+                                            <input type="email" class="form-control" placeholder="Email de trabajo">
+                                        </div>
+                                        <div class="mb-3">
+                                            <input type="password" class="form-control" placeholder="Contraseña">
+                                        </div>
+                                        <button type="submit" class="btn btn-primary w-100 mb-3">
+                                            Crear Cuenta
+                                        </button>
+                                        <small class="text-muted d-block text-center">
+                                            Al registrarte aceptas nuestros términos
+                                        </small>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-5 bg-light">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="badge bg-primary mb-2">Características</span>
+                <h2 class="display-5 fw-bold mb-3">Features & Beneficios</h2>
+                <p class="lead text-muted">Diferentes formas de presentar las características de tu producto</p>
+            </div>
+
+            <!-- Features Variant 1: Icon Grid -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Grid de Features con Iconos</h3>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card border-0 shadow-sm h-100 hover-lift">
+                            <div class="card-body p-4">
+                                <div class="feature-icon bg-primary bg-opacity-10 text-primary rounded-3 p-3 d-inline-flex mb-3">
+                                    <i class="bi bi-lightning-charge-fill fs-3"></i>
+                                </div>
+                                <h5 class="card-title fw-bold mb-3">Rendimiento Rápido</h5>
+                                <p class="card-text text-muted">
+                                    Velocidad de carga optimizada para ofrecer la mejor experiencia de usuario posible.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card border-0 shadow-sm h-100 hover-lift">
+                            <div class="card-body p-4">
+                                <div class="feature-icon bg-success bg-opacity-10 text-success rounded-3 p-3 d-inline-flex mb-3">
+                                    <i class="bi bi-shield-check fs-3"></i>
+                                </div>
+                                <h5 class="card-title fw-bold mb-3">100% Seguro</h5>
+                                <p class="card-text text-muted">
+                                    Protección avanzada con encriptación de extremo a extremo y cumplimiento GDPR.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card border-0 shadow-sm h-100 hover-lift">
+                            <div class="card-body p-4">
+                                <div class="feature-icon bg-info bg-opacity-10 text-info rounded-3 p-3 d-inline-flex mb-3">
+                                    <i class="bi bi-phone-vibrate fs-3"></i>
+                                </div>
+                                <h5 class="card-title fw-bold mb-3">Responsive Design</h5>
+                                <p class="card-text text-muted">
+                                    Diseño adaptable que funciona perfectamente en todos los dispositivos y tamaños.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card border-0 shadow-sm h-100 hover-lift">
+                            <div class="card-body p-4">
+                                <div class="feature-icon bg-warning bg-opacity-10 text-warning rounded-3 p-3 d-inline-flex mb-3">
+                                    <i class="bi bi-puzzle-fill fs-3"></i>
+                                </div>
+                                <h5 class="card-title fw-bold mb-3">Fácil Integración</h5>
+                                <p class="card-text text-muted">
+                                    Conecta con tus herramientas favoritas en minutos con nuestra API REST.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card border-0 shadow-sm h-100 hover-lift">
+                            <div class="card-body p-4">
+                                <div class="feature-icon bg-danger bg-opacity-10 text-danger rounded-3 p-3 d-inline-flex mb-3">
+                                    <i class="bi bi-headset fs-3"></i>
+                                </div>
+                                <h5 class="card-title fw-bold mb-3">Soporte 24/7</h5>
+                                <p class="card-text text-muted">
+                                    Nuestro equipo está disponible en todo momento para ayudarte cuando lo necesites.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card border-0 shadow-sm h-100 hover-lift">
+                            <div class="card-body p-4">
+                                <div class="feature-icon bg-secondary bg-opacity-10 text-secondary rounded-3 p-3 d-inline-flex mb-3">
+                                    <i class="bi bi-graph-up-arrow fs-3"></i>
+                                </div>
+                                <h5 class="card-title fw-bold mb-3">Analytics Avanzado</h5>
+                                <p class="card-text text-muted">
+                                    Métricas detalladas y reportes en tiempo real para tomar mejores decisiones.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Variant 2: Alternating Layout -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Features Alternadas (Zigzag Layout)</h3>
+
+                <!-- Feature 1 -->
+                <div class="row align-items-center mb-5 pb-5">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <span class="badge bg-primary mb-3">Automatización</span>
+                        <h3 class="display-6 fw-bold mb-3">Automatiza tus procesos</h3>
+                        <p class="lead text-muted mb-4">
+                            Ahorra tiempo y reduce errores con flujos de trabajo automatizados que se adaptan a tu negocio.
+                        </p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Workflows personalizables
+                            </li>
+                            <li class="mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Triggers inteligentes
+                            </li>
+                            <li class="mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Integraciones nativas
+                            </li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">Más Información</a>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="bg-gradient-primary rounded-3 p-5 text-center text-white">
+                            <i class="bi bi-gear-wide-connected" style="font-size: 6rem; opacity: 0.3;"></i>
+                            <p class="mt-3 mb-0">Imagen o screenshot aquí</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="row align-items-center mb-5 pb-5 flex-lg-row-reverse">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <span class="badge bg-success mb-3">Colaboración</span>
+                        <h3 class="display-6 fw-bold mb-3">Trabaja en equipo</h3>
+                        <p class="lead text-muted mb-4">
+                            Colabora en tiempo real con tu equipo desde cualquier lugar del mundo.
+                        </p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Edición simultánea
+                            </li>
+                            <li class="mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Comentarios en contexto
+                            </li>
+                            <li class="mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Control de versiones
+                            </li>
+                        </ul>
+                        <a href="#" class="btn btn-success">Explorar</a>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="bg-gradient-success rounded-3 p-5 text-center text-white">
+                            <i class="bi bi-people-fill" style="font-size: 6rem; opacity: 0.3;"></i>
+                            <p class="mt-3 mb-0">Imagen o screenshot aquí</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <span class="badge bg-info mb-3">Insights</span>
+                        <h3 class="display-6 fw-bold mb-3">Análisis inteligentes</h3>
+                        <p class="lead text-muted mb-4">
+                            Obtén insights accionables con dashboards interactivos y reportes personalizados.
+                        </p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Dashboards en tiempo real
+                            </li>
+                            <li class="mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Reportes automáticos
+                            </li>
+                            <li class="mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Exportación de datos
+                            </li>
+                        </ul>
+                        <a href="#" class="btn btn-info">Ver Demo</a>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="bg-gradient-info rounded-3 p-5 text-center text-white">
+                            <i class="bi bi-graph-up" style="font-size: 6rem; opacity: 0.3;"></i>
+                            <p class="mt-3 mb-0">Imagen o screenshot aquí</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Variant 3: Icon List -->
+            <div class="component-showcase">
+                <h3 class="h4 mb-4">Lista de Features Compacta</h3>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <div class="flex-shrink-0">
+                                <div class="bg-primary bg-opacity-10 text-primary rounded p-2">
+                                    <i class="bi bi-code-slash fs-5"></i>
+                                </div>
+                            </div>
+                            <div class="flex-grow-1 ms-3">
+                                <h6 class="fw-bold mb-1">Código Limpio</h6>
+                                <p class="text-muted mb-0 small">Código bien estructurado y documentado</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <div class="flex-shrink-0">
+                                <div class="bg-success bg-opacity-10 text-success rounded p-2">
+                                    <i class="bi bi-arrows-angle-expand fs-5"></i>
+                                </div>
+                            </div>
+                            <div class="flex-grow-1 ms-3">
+                                <h6 class="fw-bold mb-1">Escalable</h6>
+                                <p class="text-muted mb-0 small">Crece con tu negocio sin límites</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <div class="flex-shrink-0">
+                                <div class="bg-info bg-opacity-10 text-info rounded p-2">
+                                    <i class="bi bi-cloud-arrow-up fs-5"></i>
+                                </div>
+                            </div>
+                            <div class="flex-grow-1 ms-3">
+                                <h6 class="fw-bold mb-1">Cloud Native</h6>
+                                <p class="text-muted mb-0 small">Desplegado en la nube para máxima disponibilidad</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <div class="flex-shrink-0">
+                                <div class="bg-warning bg-opacity-10 text-warning rounded p-2">
+                                    <i class="bi bi-cpu fs-5"></i>
+                                </div>
+                            </div>
+                            <div class="flex-grow-1 ms-3">
+                                <h6 class="fw-bold mb-1">IA Integrada</h6>
+                                <p class="text-muted mb-0 small">Potenciado con inteligencia artificial</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <div class="flex-shrink-0">
+                                <div class="bg-danger bg-opacity-10 text-danger rounded p-2">
+                                    <i class="bi bi-lock-fill fs-5"></i>
+                                </div>
+                            </div>
+                            <div class="flex-grow-1 ms-3">
+                                <h6 class="fw-bold mb-1">Seguridad Premium</h6>
+                                <p class="text-muted mb-0 small">Certificaciones SOC 2 e ISO 27001</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <div class="flex-shrink-0">
+                                <div class="bg-secondary bg-opacity-10 text-secondary rounded p-2">
+                                    <i class="bi bi-globe fs-5"></i>
+                                </div>
+                            </div>
+                            <div class="flex-grow-1 ms-3">
+                                <h6 class="fw-bold mb-1">Multi-idioma</h6>
+                                <p class="text-muted mb-0 small">Soporta más de 30 idiomas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTAs Section -->
+    <section id="ctas" class="py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="badge bg-primary mb-2">Call to Action</span>
+                <h2 class="display-5 fw-bold mb-3">CTAs & Botones</h2>
+                <p class="lead text-muted">Diferentes variantes de llamados a la acción</p>
+            </div>
+
+            <!-- Button Variants -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Variantes de Botones</h3>
+
+                <!-- Primary Buttons -->
+                <div class="mb-4">
+                    <h5 class="mb-3">Botones Primarios</h5>
+                    <div class="d-flex flex-wrap gap-2">
+                        <button class="btn btn-primary">Primary</button>
+                        <button class="btn btn-secondary">Secondary</button>
+                        <button class="btn btn-success">Success</button>
+                        <button class="btn btn-danger">Danger</button>
+                        <button class="btn btn-warning">Warning</button>
+                        <button class="btn btn-info">Info</button>
+                        <button class="btn btn-dark">Dark</button>
+                        <button class="btn btn-light">Light</button>
+                    </div>
+                </div>
+
+                <!-- Outline Buttons -->
+                <div class="mb-4">
+                    <h5 class="mb-3">Botones Outline</h5>
+                    <div class="d-flex flex-wrap gap-2">
+                        <button class="btn btn-outline-primary">Primary</button>
+                        <button class="btn btn-outline-secondary">Secondary</button>
+                        <button class="btn btn-outline-success">Success</button>
+                        <button class="btn btn-outline-danger">Danger</button>
+                        <button class="btn btn-outline-warning">Warning</button>
+                        <button class="btn btn-outline-info">Info</button>
+                        <button class="btn btn-outline-dark">Dark</button>
+                    </div>
+                </div>
+
+                <!-- Button Sizes -->
+                <div class="mb-4">
+                    <h5 class="mb-3">Tamaños de Botones</h5>
+                    <div class="d-flex flex-wrap align-items-center gap-2">
+                        <button class="btn btn-primary btn-sm">Small</button>
+                        <button class="btn btn-primary">Normal</button>
+                        <button class="btn btn-primary btn-lg">Large</button>
+                    </div>
+                </div>
+
+                <!-- Buttons with Icons -->
+                <div class="mb-4">
+                    <h5 class="mb-3">Botones con Iconos</h5>
+                    <div class="d-flex flex-wrap gap-2">
+                        <button class="btn btn-primary">
+                            <i class="bi bi-download me-2"></i>Descargar
+                        </button>
+                        <button class="btn btn-success">
+                            <i class="bi bi-check-circle me-2"></i>Confirmar
+                        </button>
+                        <button class="btn btn-danger">
+                            <i class="bi bi-trash me-2"></i>Eliminar
+                        </button>
+                        <button class="btn btn-info">
+                            Siguiente<i class="bi bi-arrow-right ms-2"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Icon-only Buttons -->
+                <div>
+                    <h5 class="mb-3">Botones de Solo Icono</h5>
+                    <div class="d-flex flex-wrap gap-2">
+                        <button class="btn btn-primary rounded-circle" style="width: 40px; height: 40px;">
+                            <i class="bi bi-heart-fill"></i>
+                        </button>
+                        <button class="btn btn-secondary rounded-circle" style="width: 40px; height: 40px;">
+                            <i class="bi bi-share-fill"></i>
+                        </button>
+                        <button class="btn btn-success rounded-circle" style="width: 40px; height: 40px;">
+                            <i class="bi bi-plus-lg"></i>
+                        </button>
+                        <button class="btn btn-danger rounded-circle" style="width: 40px; height: 40px;">
+                            <i class="bi bi-x-lg"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Sections -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Secciones de CTA Completas</h3>
+
+                <!-- CTA 1: Simple Centered -->
+                <div class="bg-primary text-white rounded-3 p-5 text-center mb-4">
+                    <h3 class="display-6 fw-bold mb-3">¿Listo para comenzar?</h3>
+                    <p class="lead mb-4">Únete a miles de empresas que ya confían en nosotros</p>
+                    <div class="d-flex gap-3 justify-content-center">
+                        <button class="btn btn-light btn-lg">Comenzar Gratis</button>
+                        <button class="btn btn-outline-light btn-lg">Contactar Ventas</button>
+                    </div>
+                </div>
+
+                <!-- CTA 2: With Background Pattern -->
+                <div class="bg-gradient text-white rounded-3 p-5 mb-4 position-relative overflow-hidden">
+                    <div class="row align-items-center position-relative" style="z-index: 1;">
+                        <div class="col-lg-8">
+                            <h3 class="display-6 fw-bold mb-3">Transforma tu negocio hoy</h3>
+                            <p class="lead mb-0">No necesitas tarjeta de crédito. Comienza en menos de 2 minutos.</p>
+                        </div>
+                        <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                            <button class="btn btn-light btn-lg">
+                                Prueba Gratuita<i class="bi bi-arrow-right ms-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA 3: With Stats -->
+                <div class="bg-dark text-white rounded-3 p-5">
+                    <div class="text-center mb-4">
+                        <h3 class="display-6 fw-bold mb-3">Números que hablan por sí solos</h3>
+                        <p class="lead text-white-50">Resultados reales de empresas reales</p>
+                    </div>
+                    <div class="row g-4 mb-4">
+                        <div class="col-md-4 text-center">
+                            <div class="display-4 fw-bold text-info mb-2">10M+</div>
+                            <p class="text-white-50 mb-0">Usuarios activos</p>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <div class="display-4 fw-bold text-success mb-2">99.9%</div>
+                            <p class="text-white-50 mb-0">Uptime garantizado</p>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <div class="display-4 fw-bold text-warning mb-2">4.9</div>
+                            <p class="text-white-50 mb-0">Valoración promedio</p>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <button class="btn btn-primary btn-lg">Únete Ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Button Groups -->
+            <div class="component-showcase">
+                <h3 class="h4 mb-4">Grupos de Botones</h3>
+
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <h5 class="mb-3">Grupo Horizontal</h5>
+                        <div class="btn-group" role="group">
+                            <button class="btn btn-outline-primary">Izquierda</button>
+                            <button class="btn btn-outline-primary">Centro</button>
+                            <button class="btn btn-outline-primary">Derecha</button>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <h5 class="mb-3">Grupo Vertical</h5>
+                        <div class="btn-group-vertical" role="group">
+                            <button class="btn btn-outline-secondary">Opción 1</button>
+                            <button class="btn btn-outline-secondary">Opción 2</button>
+                            <button class="btn btn-outline-secondary">Opción 3</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-5 bg-light">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="badge bg-primary mb-2">Testimonios</span>
+                <h2 class="display-5 fw-bold mb-3">Lo que dicen nuestros clientes</h2>
+                <p class="lead text-muted">Social proof y reseñas para generar confianza</p>
+            </div>
+
+            <!-- Testimonial Cards -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Tarjetas de Testimonios</h3>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+                                <div class="mb-3">
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                </div>
+                                <p class="card-text mb-4">
+                                    "Esta plataforma ha transformado completamente la manera en que trabajamos.
+                                    La productividad de nuestro equipo ha aumentado un 300%."
+                                </p>
+                                <div class="d-flex align-items-center">
+                                    <div class="avatar bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3"
+                                         style="width: 48px; height: 48px; font-size: 20px;">
+                                        JS
+                                    </div>
+                                    <div>
+                                        <h6 class="mb-0 fw-bold">Juan Sánchez</h6>
+                                        <small class="text-muted">CEO, TechCorp</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+                                <div class="mb-3">
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                </div>
+                                <p class="card-text mb-4">
+                                    "Increíble soporte y facilidad de uso. No puedo imaginar volver a nuestra
+                                    herramienta anterior. Simplemente perfecto."
+                                </p>
+                                <div class="d-flex align-items-center">
+                                    <div class="avatar bg-success text-white rounded-circle d-flex align-items-center justify-content-center me-3"
+                                         style="width: 48px; height: 48px; font-size: 20px;">
+                                        ML
+                                    </div>
+                                    <div>
+                                        <h6 class="mb-0 fw-bold">María López</h6>
+                                        <small class="text-muted">Product Manager, Innovate Inc</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+                                <div class="mb-3">
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                </div>
+                                <p class="card-text mb-4">
+                                    "La mejor inversión que hemos hecho este año. El ROI fue visible
+                                    en menos de un mes. Totalmente recomendado."
+                                </p>
+                                <div class="d-flex align-items-center">
+                                    <div class="avatar bg-info text-white rounded-circle d-flex align-items-center justify-content-center me-3"
+                                         style="width: 48px; height: 48px; font-size: 20px;">
+                                        CR
+                                    </div>
+                                    <div>
+                                        <h6 class="mb-0 fw-bold">Carlos Rodríguez</h6>
+                                        <small class="text-muted">CTO, StartupXYZ</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Client Logos -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Logos de Clientes</h3>
+                <div class="bg-white rounded-3 p-5">
+                    <p class="text-center text-muted mb-4">Empresas que confían en nosotros</p>
+                    <div class="row g-4 align-items-center justify-content-center text-center">
+                        <div class="col-6 col-md-3">
+                            <div class="text-muted opacity-75 fw-bold fs-4">COMPANY 1</div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="text-muted opacity-75 fw-bold fs-4">COMPANY 2</div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="text-muted opacity-75 fw-bold fs-4">COMPANY 3</div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="text-muted opacity-75 fw-bold fs-4">COMPANY 4</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="component-showcase">
+                <h3 class="h4 mb-4">Estadísticas & Números</h3>
+                <div class="row g-4 text-center">
+                    <div class="col-md-3">
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <div class="display-4 fw-bold text-primary mb-2">15k+</div>
+                                <p class="text-muted mb-0">Clientes Satisfechos</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <div class="display-4 fw-bold text-success mb-2">98%</div>
+                                <p class="text-muted mb-0">Tasa de Satisfacción</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <div class="display-4 fw-bold text-info mb-2">24/7</div>
+                                <p class="text-muted mb-0">Soporte Disponible</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <div class="display-4 fw-bold text-warning mb-2">50M+</div>
+                                <p class="text-muted mb-0">Transacciones</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="badge bg-primary mb-2">Pricing</span>
+                <h2 class="display-5 fw-bold mb-3">Planes y Precios</h2>
+                <p class="lead text-muted">Elige el plan perfecto para tu negocio</p>
+            </div>
+
+            <!-- Pricing Toggle -->
+            <div class="text-center mb-5">
+                <div class="btn-group" role="group">
+                    <input type="radio" class="btn-check" name="pricing-toggle" id="monthly" checked>
+                    <label class="btn btn-outline-primary" for="monthly">Mensual</label>
+                    <input type="radio" class="btn-check" name="pricing-toggle" id="yearly">
+                    <label class="btn btn-outline-primary" for="yearly">Anual <span class="badge bg-success ms-1">-20%</span></label>
+                </div>
+            </div>
+
+            <!-- Pricing Cards -->
+            <div class="component-showcase mb-5">
+                <div class="row g-4">
+                    <!-- Starter Plan -->
+                    <div class="col-lg-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+                                <h5 class="card-title fw-bold mb-3">Starter</h5>
+                                <p class="text-muted mb-4">Perfecto para empezar</p>
+                                <div class="mb-4">
+                                    <span class="display-4 fw-bold">$29</span>
+                                    <span class="text-muted">/mes</span>
+                                </div>
+                                <ul class="list-unstyled mb-4">
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Hasta 10 usuarios
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        10GB de almacenamiento
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Soporte por email
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Actualizaciones gratuitas
+                                    </li>
+                                    <li class="mb-3 text-muted">
+                                        <i class="bi bi-x-circle me-2"></i>
+                                        Analytics avanzado
+                                    </li>
+                                    <li class="mb-3 text-muted">
+                                        <i class="bi bi-x-circle me-2"></i>
+                                        Integraciones premium
+                                    </li>
+                                </ul>
+                                <button class="btn btn-outline-primary w-100">Comenzar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Professional Plan (Popular) -->
+                    <div class="col-lg-4">
+                        <div class="card border-primary shadow-lg h-100 position-relative">
+                            <div class="position-absolute top-0 start-50 translate-middle">
+                                <span class="badge bg-primary">Más Popular</span>
+                            </div>
+                            <div class="card-body p-4">
+                                <h5 class="card-title fw-bold mb-3 text-primary">Professional</h5>
+                                <p class="text-muted mb-4">Para equipos en crecimiento</p>
+                                <div class="mb-4">
+                                    <span class="display-4 fw-bold text-primary">$79</span>
+                                    <span class="text-muted">/mes</span>
+                                </div>
+                                <ul class="list-unstyled mb-4">
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Usuarios ilimitados
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        100GB de almacenamiento
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Soporte prioritario 24/7
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Actualizaciones gratuitas
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Analytics avanzado
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Integraciones premium
+                                    </li>
+                                </ul>
+                                <button class="btn btn-primary w-100">Comenzar Prueba</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Enterprise Plan -->
+                    <div class="col-lg-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+                                <h5 class="card-title fw-bold mb-3">Enterprise</h5>
+                                <p class="text-muted mb-4">Para grandes empresas</p>
+                                <div class="mb-4">
+                                    <span class="display-4 fw-bold">Custom</span>
+                                </div>
+                                <ul class="list-unstyled mb-4">
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Todo de Professional
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Almacenamiento ilimitado
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Account manager dedicado
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        SLA personalizado
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Onboarding personalizado
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Desarrollo a medida
+                                    </li>
+                                </ul>
+                                <button class="btn btn-dark w-100">Contactar Ventas</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comparison Table -->
+            <div class="component-showcase">
+                <h3 class="h4 mb-4">Tabla de Comparación de Planes</h3>
+                <div class="table-responsive bg-white rounded-3 shadow-sm">
+                    <table class="table table-hover mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Característica</th>
+                                <th class="text-center">Starter</th>
+                                <th class="text-center">Professional</th>
+                                <th class="text-center">Enterprise</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Usuarios</td>
+                                <td class="text-center">Hasta 10</td>
+                                <td class="text-center">Ilimitados</td>
+                                <td class="text-center">Ilimitados</td>
+                            </tr>
+                            <tr>
+                                <td>Almacenamiento</td>
+                                <td class="text-center">10GB</td>
+                                <td class="text-center">100GB</td>
+                                <td class="text-center">Ilimitado</td>
+                            </tr>
+                            <tr>
+                                <td>Soporte</td>
+                                <td class="text-center">Email</td>
+                                <td class="text-center">24/7</td>
+                                <td class="text-center">Dedicado</td>
+                            </tr>
+                            <tr>
+                                <td>Analytics</td>
+                                <td class="text-center"><i class="bi bi-x-lg text-danger"></i></td>
+                                <td class="text-center"><i class="bi bi-check-lg text-success"></i></td>
+                                <td class="text-center"><i class="bi bi-check-lg text-success"></i></td>
+                            </tr>
+                            <tr>
+                                <td>API Access</td>
+                                <td class="text-center"><i class="bi bi-x-lg text-danger"></i></td>
+                                <td class="text-center"><i class="bi bi-check-lg text-success"></i></td>
+                                <td class="text-center"><i class="bi bi-check-lg text-success"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Custom Branding</td>
+                                <td class="text-center"><i class="bi bi-x-lg text-danger"></i></td>
+                                <td class="text-center"><i class="bi bi-x-lg text-danger"></i></td>
+                                <td class="text-center"><i class="bi bi-check-lg text-success"></i></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Forms Section -->
+    <section id="forms" class="py-5 bg-light">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="badge bg-primary mb-2">Formularios</span>
+                <h2 class="display-5 fw-bold mb-3">Forms & Lead Generation</h2>
+                <p class="lead text-muted">Diferentes tipos de formularios para capturar leads</p>
+            </div>
+
+            <!-- Newsletter Form -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Newsletter Signup</h3>
+                <div class="row g-4">
+                    <!-- Variant 1: Inline -->
+                    <div class="col-lg-6">
+                        <div class="bg-white rounded-3 p-4 shadow-sm">
+                            <h5 class="mb-3">Newsletter Inline</h5>
+                            <p class="text-muted mb-3">Suscríbete para recibir las últimas novedades</p>
+                            <form>
+                                <div class="input-group mb-3">
+                                    <input type="email" class="form-control" placeholder="tu@email.com">
+                                    <button class="btn btn-primary" type="submit">Suscribirse</button>
+                                </div>
+                                <small class="text-muted">No spam. Puedes darte de baja en cualquier momento.</small>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Variant 2: Stacked -->
+                    <div class="col-lg-6">
+                        <div class="bg-gradient-primary text-white rounded-3 p-4">
+                            <h5 class="mb-3">Newsletter Destacado</h5>
+                            <p class="mb-3">Únete a 10,000+ suscriptores</p>
+                            <form>
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Nombre">
+                                </div>
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Email">
+                                </div>
+                                <button class="btn btn-light w-100" type="submit">Suscribirse Gratis</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Formulario de Contacto</h3>
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-body p-5">
+                                <h4 class="card-title mb-4">Envíanos un mensaje</h4>
+                                <form>
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="firstName" class="form-label">Nombre</label>
+                                            <input type="text" class="form-control" id="firstName" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="lastName" class="form-label">Apellido</label>
+                                            <input type="text" class="form-control" id="lastName" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="email" class="form-label">Email</label>
+                                            <input type="email" class="form-control" id="email" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="phone" class="form-label">Teléfono</label>
+                                            <input type="tel" class="form-control" id="phone">
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="subject" class="form-label">Asunto</label>
+                                            <select class="form-select" id="subject">
+                                                <option selected>Selecciona una opción</option>
+                                                <option value="1">Consulta general</option>
+                                                <option value="2">Soporte técnico</option>
+                                                <option value="3">Ventas</option>
+                                                <option value="4">Otro</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="message" class="form-label">Mensaje</label>
+                                            <textarea class="form-control" id="message" rows="4" required></textarea>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="agree">
+                                                <label class="form-check-label" for="agree">
+                                                    Acepto la política de privacidad
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <button type="submit" class="btn btn-primary btn-lg w-100">
+                                                <i class="bi bi-send me-2"></i>Enviar Mensaje
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lead Generation Form -->
+            <div class="component-showcase">
+                <h3 class="h4 mb-4">Formulario de Registro / Lead Gen</h3>
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <h3 class="display-6 fw-bold mb-3">Comienza tu prueba gratuita de 14 días</h3>
+                        <p class="lead text-muted mb-4">
+                            Sin tarjeta de crédito requerida. Cancela en cualquier momento.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Acceso completo a todas las funciones
+                            </li>
+                            <li class="mb-2">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Soporte prioritario
+                            </li>
+                            <li class="mb-2">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Configuración guiada
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="card border-0 shadow-lg">
+                            <div class="card-body p-4">
+                                <form>
+                                    <div class="mb-3">
+                                        <label for="fullName" class="form-label">Nombre completo</label>
+                                        <input type="text" class="form-control form-control-lg" id="fullName" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="workEmail" class="form-label">Email de trabajo</label>
+                                        <input type="email" class="form-control form-control-lg" id="workEmail" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="company" class="form-label">Empresa</label>
+                                        <input type="text" class="form-control form-control-lg" id="company" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="password" class="form-label">Contraseña</label>
+                                        <input type="password" class="form-control form-control-lg" id="password" required>
+                                    </div>
+                                    <div class="mb-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="terms">
+                                            <label class="form-check-label small" for="terms">
+                                                Acepto los <a href="#">términos y condiciones</a>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary btn-lg w-100 mb-3">
+                                        Crear Cuenta Gratis
+                                    </button>
+                                    <p class="text-center text-muted small mb-0">
+                                        ¿Ya tienes cuenta? <a href="#">Inicia sesión</a>
+                                    </p>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footers Section -->
+    <section id="footers" class="py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="badge bg-primary mb-2">Footers</span>
+                <h2 class="display-5 fw-bold mb-3">Variantes de Footer</h2>
+                <p class="lead text-muted">Diferentes estilos de pie de página para tu landing</p>
+            </div>
+
+            <!-- Footer Variant 1: Simple -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Footer Simple</h3>
+                <div class="bg-dark text-white rounded-3 p-5">
+                    <div class="row">
+                        <div class="col-lg-6 mb-4 mb-lg-0">
+                            <h5 class="fw-bold mb-3">
+                                <i class="bi bi-lightning-fill text-primary me-2"></i>BrandName
+                            </h5>
+                            <p class="text-white-50 mb-3">
+                                Construyendo el futuro de la tecnología, una línea de código a la vez.
+                            </p>
+                            <div class="d-flex gap-3">
+                                <a href="#" class="text-white-50 hover-lift"><i class="bi bi-facebook fs-5"></i></a>
+                                <a href="#" class="text-white-50 hover-lift"><i class="bi bi-twitter fs-5"></i></a>
+                                <a href="#" class="text-white-50 hover-lift"><i class="bi bi-instagram fs-5"></i></a>
+                                <a href="#" class="text-white-50 hover-lift"><i class="bi bi-linkedin fs-5"></i></a>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row">
+                                <div class="col-6">
+                                    <h6 class="fw-bold mb-3">Producto</h6>
+                                    <ul class="list-unstyled">
+                                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Características</a></li>
+                                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Precios</a></li>
+                                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Casos de uso</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-6">
+                                    <h6 class="fw-bold mb-3">Empresa</h6>
+                                    <ul class="list-unstyled">
+                                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Sobre nosotros</a></li>
+                                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Blog</a></li>
+                                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Contacto</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-4 border-secondary">
+                    <div class="text-center text-white-50">
+                        <small>© 2024 BrandName. Todos los derechos reservados.</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Variant 2: Multi-column -->
+            <div class="component-showcase mb-5">
+                <h3 class="h4 mb-4">Footer Multi-columna</h3>
+                <div class="bg-light rounded-3 p-5">
+                    <div class="row g-4 mb-4">
+                        <div class="col-lg-3">
+                            <h5 class="fw-bold mb-3">
+                                <i class="bi bi-gem text-primary me-2"></i>Premium
+                            </h5>
+                            <p class="text-muted mb-3">
+                                Tu plataforma de confianza para el éxito.
+                            </p>
+                        </div>
+                        <div class="col-lg-2">
+                            <h6 class="fw-bold mb-3">Producto</h6>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Features</a></li>
+                                <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Integraciones</a></li>
+                                <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Pricing</a></li>
+                                <li class="mb-2"><a href="#" class="text-muted text-decoration-none">FAQ</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-2">
+                            <h6 class="fw-bold mb-3">Recursos</h6>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Blog</a></li>
+                                <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Guías</a></li>
+                                <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Webinars</a></li>
+                                <li class="mb-2"><a href="#" class="text-muted text-decoration-none">API Docs</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-2">
+                            <h6 class="fw-bold mb-3">Empresa</h6>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Nosotros</a></li>
+                                <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Carreras</a></li>
+                                <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Prensa</a></li>
+                                <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Contacto</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-3">
+                            <h6 class="fw-bold mb-3">Newsletter</h6>
+                            <p class="text-muted small mb-3">Recibe las últimas novedades</p>
+                            <div class="input-group mb-3">
+                                <input type="email" class="form-control" placeholder="Email">
+                                <button class="btn btn-primary" type="button">
+                                    <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-4">
+                    <div class="d-md-flex justify-content-between align-items-center text-center text-md-start">
+                        <div class="text-muted small mb-3 mb-md-0">
+                            © 2024 Premium. Todos los derechos reservados.
+                        </div>
+                        <div class="d-flex gap-4 justify-content-center">
+                            <a href="#" class="text-muted small text-decoration-none">Privacidad</a>
+                            <a href="#" class="text-muted small text-decoration-none">Términos</a>
+                            <a href="#" class="text-muted small text-decoration-none">Cookies</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Variant 3: With CTA -->
+            <div class="component-showcase">
+                <h3 class="h4 mb-4">Footer con CTA</h3>
+                <div class="bg-gradient text-white rounded-3 overflow-hidden">
+                    <div class="p-5 text-center">
+                        <h3 class="display-6 fw-bold mb-3">¿Listo para empezar?</h3>
+                        <p class="lead mb-4">Únete a miles de empresas que ya confían en nosotros</p>
+                        <button class="btn btn-light btn-lg">Comenzar Gratis</button>
+                    </div>
+                    <div class="bg-dark bg-opacity-25 p-4">
+                        <div class="row g-3 text-center">
+                            <div class="col-md-4">
+                                <a href="#" class="text-white text-decoration-none d-block">
+                                    <i class="bi bi-facebook fs-4 mb-2"></i>
+                                    <div class="small">Facebook</div>
+                                </a>
+                            </div>
+                            <div class="col-md-4">
+                                <a href="#" class="text-white text-decoration-none d-block">
+                                    <i class="bi bi-twitter fs-4 mb-2"></i>
+                                    <div class="small">Twitter</div>
+                                </a>
+                            </div>
+                            <div class="col-md-4">
+                                <a href="#" class="text-white text-decoration-none d-block">
+                                    <i class="bi bi-linkedin fs-4 mb-2"></i>
+                                    <div class="small">LinkedIn</div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-3 text-center bg-dark bg-opacity-50">
+                        <small>© 2024 Todos los derechos reservados</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-primary rounded-circle position-fixed bottom-0 end-0 m-4" style="width: 50px; height: 50px; display: none; z-index: 1000;">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="bootstrap-5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
